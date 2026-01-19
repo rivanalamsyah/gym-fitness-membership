@@ -1,0 +1,127 @@
+{
+  "memberships": [
+    {
+      "id": 1,
+      "name": "Daily Pass",
+      "duration": "1 Day",
+      "price": 50000,
+      "originalPrice": 75000,
+      "currency": "IDR",
+      "popular": false,
+      "features": [
+        "Full gym access",
+        "All group classes",
+        "Locker room access",
+        "Free parking",
+        "No registration fee"
+      ],
+      "benefits": [
+        "Perfect for trial",
+        "No commitment",
+        "Instant access",
+        "All facilities included"
+      ],
+      "paymentLinks": {
+        "midtrans": "https://demo.midtrans.com/pay",
+        "xendit": "https://checkout.xendit.co/web/dummy-invoice",
+        "stripe": "https://buy.stripe.com/test_dummy",
+        "qris": "/images/qris/daily-pass.jpg",
+        "whatsapp": "https://wa.me/6281234567890?text=Hi%20I%20want%20to%20buy%20Daily%20Pass%20for%20Rp%2050.000"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Monthly Membership",
+      "duration": "1 Month",
+      "price": 299000,
+      "originalPrice": 399000,
+      "currency": "IDR",
+      "popular": false,
+      "features": [
+        "Unlimited gym access",
+        "All group classes included",
+        "Personal locker",
+        "Free fitness assessment",
+        "Nutrition consultation",
+        "Guest pass (2/month)"
+      ],
+      "benefits": [
+        "Flexible monthly plan",
+        "Cancel anytime",
+        "Member discounts",
+        "Priority booking"
+      ],
+      "paymentLinks": {
+        "midtrans": "https://demo.midtrans.com/pay",
+        "xendit": "https://checkout.xendit.co/web/dummy-invoice",
+        "stripe": "https://buy.stripe.com/test_dummy",
+        "qris": "/images/qris/monthly.jpg",
+        "whatsapp": "https://wa.me/6281234567890?text=Hi%20I%20want%20to%20buy%20Monthly%20Membership%20for%20Rp%20299.000"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Quarterly Membership",
+      "duration": "3 Months",
+      "price": 799000,
+      "originalPrice": 1197000,
+      "currency": "IDR",
+      "popular": true,
+      "features": [
+        "Everything in Monthly",
+        "2 Personal Training sessions",
+        "Free towel service",
+        "Sauna access",
+        "Massage discount (20%)",
+        "Guest pass (4/month)",
+        "Free protein shake (1/week)"
+      ],
+      "benefits": [
+        "Save 33% vs monthly",
+        "Best value package",
+        "Premium amenities",
+        "Exclusive member events"
+      ],
+      "paymentLinks": {
+        "midtrans": "https://demo.midtrans.com/pay",
+        "xendit": "https://checkout.xendit.co/web/dummy-invoice",
+        "stripe": "https://buy.stripe.com/test_dummy",
+        "qris": "/images/qris/quarterly.jpg",
+        "whatsapp": "https://wa.me/6281234567890?text=Hi%20I%20want%20to%20buy%20Quarterly%20Membership%20for%20Rp%20799.000"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Annual Membership",
+      "duration": "12 Months",
+      "price": 2499000,
+      "originalPrice": 4788000,
+      "currency": "IDR",
+      "popular": false,
+      "features": [
+        "Everything in Quarterly",
+        "6 Personal Training sessions",
+        "Unlimited guest passes",
+        "Free merchandise (t-shirt + water bottle)",
+        "VIP locker access",
+        "Free nutrition plan",
+        "Priority class booking",
+        "Birthday special treatment"
+      ],
+      "benefits": [
+        "Save 48% vs monthly",
+        "Best long-term value",
+        "VIP treatment",
+        "Exclusive member perks",
+        "Annual member party"
+      ],
+      "paymentLinks": {
+        "midtrans": "https://demo.midtrans.com/pay",
+        "xendit": "https://checkout.xendit.co/web/dummy-invoice",
+        "stripe": "https://buy.stripe.com/test_dummy",
+        "qris": "/images/qris/annual.jpg",
+        "whatsapp": "https://wa.me/6281234567890?text=Hi%20I%20want%20to%20buy%20Annual%20Membership%20for%20Rp%202.499.000"
+      }
+    }
+  ]
+}

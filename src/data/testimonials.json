@@ -1,0 +1,49 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Andi Pratama",
+      "role": "Software Engineer",
+      "image": "/images/testimonials/andi.jpg",
+      "rating": 5,
+      "comment": "Amazing gym with top-notch equipment and friendly trainers. The glassmorphism design makes it feel so modern and premium. Lost 15kg in 3 months!",
+      "date": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "name": "Siti Nurhaliza",
+      "role": "Marketing Manager",
+      "image": "/images/testimonials/siti.jpg",
+      "rating": 5,
+      "comment": "Best gym I've ever joined! The classes are diverse and the instructors are professional. The quarterly membership gives great value for money.",
+      "date": "2024-02-20"
+    },
+    {
+      "id": 3,
+      "name": "Budi Santoso",
+      "role": "Entrepreneur",
+      "image": "/images/testimonials/budi.jpg",
+      "rating": 4,
+      "comment": "Great facilities and clean environment. The personal training sessions really helped me achieve my fitness goals. Highly recommended!",
+      "date": "2024-03-10"
+    },
+    {
+      "id": 4,
+      "name": "Maya Putri",
+      "role": "Designer",
+      "image": "/images/testimonials/maya.jpg",
+      "rating": 5,
+      "comment": "Love the yoga studio and spa facilities! The atmosphere is so relaxing. The annual membership is totally worth it for the VIP treatment.",
+      "date": "2024-03-25"
+    },
+    {
+      "id": 5,
+      "name": "Rizky Ahmad",
+      "role": "Student",
+      "image": "/images/testimonials/rizky.jpg",
+      "rating": 4,
+      "comment": "Affordable pricing with excellent facilities. The HIIT classes are intense but effective. Great place for students on a budget!",
+      "date": "2024-04-05"
+    }
+  ]
+}

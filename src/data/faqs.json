@@ -1,0 +1,54 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What are the gym operating hours?",
+      "answer": "Our gym is open 24/7 for premium members. For regular members, we're open from 5:00 AM to 11:00 PM on weekdays, and 6:00 AM to 10:00 PM on weekends."
+    },
+    {
+      "id": 2,
+      "question": "Do I need to book classes in advance?",
+      "answer": "Yes, we recommend booking classes 24 hours in advance through our mobile app or at the front desk. Premium members get priority booking up to 7 days in advance."
+    },
+    {
+      "id": 3,
+      "question": "Is there a joining fee?",
+      "answer": "No, we don't charge any joining fees or hidden costs. The price you see is the price you pay - transparent pricing guaranteed."
+    },
+    {
+      "id": 4,
+      "question": "Can I freeze my membership?",
+      "answer": "Yes, you can freeze your membership for up to 3 months per year. Freezing is available for monthly, quarterly, and annual memberships with a small freeze fee."
+    },
+    {
+      "id": 5,
+      "question": "What should I bring for my first visit?",
+      "answer": "Bring comfortable workout clothes, a water bottle, and a towel. We provide locks for lockers, and you can rent towels if needed. Don't forget your ID for registration!"
+    },
+    {
+      "id": 6,
+      "question": "Are personal trainers included in the membership?",
+      "answer": "Personal training sessions are not included in standard memberships but are available as add-ons. Quarterly and annual memberships include complimentary PT sessions."
+    },
+    {
+      "id": 7,
+      "question": "Is there parking available?",
+      "answer": "Yes, we offer free parking for all members. Premium members get reserved parking spots close to the entrance."
+    },
+    {
+      "id": 8,
+      "question": "Can I bring a friend?",
+      "answer": "Members with guest passes can bring friends. Monthly members get 2 guest passes per month, quarterly members get 4, and annual members have unlimited guest privileges."
+    },
+    {
+      "id": 9,
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major payment methods including credit/debit cards, bank transfers, e-wallets (OVO, GoPay, DANA), QRIS, and cash payments at the front desk."
+    },
+    {
+      "id": 10,
+      "question": "How do I cancel my membership?",
+      "answer": "You can cancel anytime with 30 days notice. Monthly memberships can be canceled monthly, while quarterly and annual memberships have pro-rated refunds for unused months."
+    }
+  ]
+}

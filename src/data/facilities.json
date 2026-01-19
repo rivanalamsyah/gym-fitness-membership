@@ -1,0 +1,46 @@
+{
+  "facilities": [
+    {
+      "id": 1,
+      "name": "Cardio Zone",
+      "description": "State-of-the-art treadmills, ellipticals, and stationary bikes with personal entertainment systems",
+      "icon": "Heart",
+      "image": "/images/fasilitas-1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Strength Training",
+      "description": "Complete range of free weights, machines, and functional training equipment",
+      "icon": "Dumbbell",
+      "image": "/images/fasilitas-2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "CrossFit Area",
+      "description": "Dedicated space for functional fitness with ropes, boxes, and Olympic lifting platforms",
+      "icon": "Target",
+      "image": "/images/fasilitas-3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Yoga Studio",
+      "description": "Peaceful environment with mats, blocks, and props for all yoga practices",
+      "icon": "Flower",
+      "image": "/images/fasilitas-4.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Spa & Sauna",
+      "description": "Relax and recover in our premium spa facilities and traditional sauna",
+      "icon": "TreePine",
+      "image": "/images/fasilitas-5.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Juice Bar",
+      "description": "Fresh smoothies, protein shakes, and healthy snacks to fuel your workout",
+      "icon": "GlassWater",
+      "image": "/images/fasilitas-1.jpg"
+    }
+  ]
+}

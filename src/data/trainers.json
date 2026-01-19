@@ -1,0 +1,112 @@
+{
+  "trainers": [
+    {
+      "id": 1,
+      "name": "Sarah Johnson",
+      "specialty": "Yoga & Pilates",
+      "experience": "8 years",
+      "certification": "RYT 500, NASM-CPT",
+      "image": "/images/trainers/sarah.jpg",
+      "bio": "Sarah is a certified yoga instructor with over 8 years of experience. She specializes in Hatha, Vinyasa, and Restorative yoga.",
+      "achievements": [
+        "Yoga Alliance Certified",
+        "200+ Happy Students",
+        "Specialized in Flexibility Training"
+      ],
+      "social": {
+        "instagram": "@sarahyoga",
+        "facebook": "sarah.johnson.yoga"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Mike Chen",
+      "specialty": "HIIT & Strength Training",
+      "experience": "10 years",
+      "certification": "ACE-CPT, CrossFit L2",
+      "image": "/images/trainers/mike.jpg",
+      "bio": "Mike is a former athlete turned fitness trainer. He specializes in high-intensity interval training and strength conditioning.",
+      "achievements": [
+        "CrossFit Level 2 Trainer",
+        "National Bodybuilding Competitor",
+        "500+ Clients Trained"
+      ],
+      "social": {
+        "instagram": "@mikechen.fitness",
+        "facebook": "mike.chen.fitness"
+      }
+    },
+    {
+      "id": 3,
+      "name": "David Smith",
+      "specialty": "Strength & Conditioning",
+      "experience": "12 years",
+      "certification": "NSCA-CSCS, USAW",
+      "image": "/images/trainers/david.jpg",
+      "bio": "David is a strength and conditioning specialist with experience training professional athletes and fitness enthusiasts.",
+      "achievements": [
+        "CSCS Certified",
+        "Olympic Weightlifting Coach",
+        "Worked with Pro Athletes"
+      ],
+      "social": {
+        "instagram": "@davidsmith.strength",
+        "facebook": "david.smith.strength"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Emma Wilson",
+      "specialty": "Yoga & Meditation",
+      "experience": "6 years",
+      "certification": "RYT 300, Meditation Teacher",
+      "image": "/images/trainers/emma.jpg",
+      "bio": "Emma combines traditional yoga practices with modern mindfulness techniques to help students find balance and peace.",
+      "achievements": [
+        "Meditation Teacher Certified",
+        "Mindfulness Specialist",
+        "Stress Management Expert"
+      ],
+      "social": {
+        "instagram": "@emmawilson.yoga",
+        "facebook": "emma.wilson.mindfulness"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Tom Anderson",
+      "specialty": "CrossFit & Functional Training",
+      "experience": "9 years",
+      "certification": "CrossFit L3, FMS",
+      "image": "/images/trainers/tom.jpg",
+      "bio": "Tom is a passionate CrossFit trainer who believes in functional movement patterns and sustainable fitness practices.",
+      "achievements": [
+        "CrossFit Level 3 Trainer",
+        "Functional Movement Specialist",
+        "Multiple CrossFit Games Athlete"
+      ],
+      "social": {
+        "instagram": "@tomanderson.crossfit",
+        "facebook": "tom.anderson.crossfit"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Lisa Park",
+      "specialty": "Spin & Cardio",
+      "experience": "7 years",
+      "certification": "Mad Dogg Athletics, AFAA",
+      "image": "/images/trainers/lisa.jpg",
+      "bio": "Lisa brings energy and motivation to every spin class. Her high-energy cardio workouts are perfect for all fitness levels.",
+      "achievements": [
+        "Certified Spin Instructor",
+        "Cardio Specialist",
+        "Group Fitness Expert"
+      ],
+      "social": {
+        "instagram": "@lisapark.spin",
+        "facebook": "lisa.park.fitness"
+      }
+    }
+  ]
+}
